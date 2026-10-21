@@ -1,0 +1,242 @@
+/* Google Fonts - Nunito shriftini ulash */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+/* Umumiylashtirish va Asosiy Sozlamalar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #fff8ef;
+    color: #16181d;
+    line-height: 1.6;
+    padding: 0 16px; /* Mobil ekran chetlarida joy qolishi uchun */
+}
+
+/* Sahifa enini cheklash va markazlashtirish */
+.header, 
+.hero, 
+.kartalar, 
+.footer {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+/* Header va Menyu Qismi */
+.header {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 16px;
+    margin-top: 16px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    transition: opacity 0.2s ease;
+}
+
+.menu a:hover {
+    opacity: 0.85;
+}
+
+.header-btn {
+    background-color: #c2410c;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.header-btn:hover {
+    background-color: #9a3412;
+}
+
+/* Hero (Bosh Qism) */
+.hero {
+    text-align: center;
+    padding: 20px 10px 40px 10px;
+    margin-bottom: 30px;
+}
+
+.hero-tag {
+    display: inline-block;
+    background-color: #ffe4e6;
+    color: #c2410c;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 900;
+    color: #16181d;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-problem {
+    color: #52525b;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.btn-primary {
+    background-color: #c2410c;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+    background-color: #9a3412;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #1d4ed8;
+    border: 2px solid #1d4ed8;
+    padding: 14px 28px;
+    font-family: 'Nunito', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* 3 ta Karta Qismi */
+.kartalar {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.karta {
+    flex: 1;
+    background-color: #ffffff;
+    border: 2px solid #1d4ed8;
+    border-radius: 16px;
+    padding: 28px 20px;
+    box-shadow: 0 10px 25px rgba(29, 78, 216, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.karta:hover {
+    transform: translateY(-5px);
+}
+
+.karta h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #c2410c;
+    margin-bottom: 12px;
+}
+
+.karta p {
+    color: #374151;
+    font-size: 15px;
+}
+
+/* Footer Qismi */
+.footer {
+    text-align: center;
+    padding: 24px;
+    color: #6b7280;
+    font-weight: 600;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Telefonlar va kichik ekranlar uchun qoidalar (Mobil Moslashuv) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+        padding: 20px 16px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .header-btn {
+        width: 100%;
+    }
+
+    .hero-title {
+        font-size: 30px; /* Telefonda sarlavha sig'ishi uchun kichiklashtirildi */
+    }
+
+    .hero-problem {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .btn-primary, 
+    .btn-secondary {
+        width: 100%; /* Tugmalar telefonda to'liq eni bo'ylab qulay bosiladi */
+    }
+
+    .kartalar {
+        flex-direction: column; /* Kartalar bir-birining ostiga tushadi */
+        gap: 16px;
+    }
+}
