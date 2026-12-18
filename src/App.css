@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f3f6fb;
+  color: #172554;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+.title {
+  margin: 0;
+  padding: 28px 24px 0;
+  text-align: center;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  padding: 24px;
+}
+
+.game-card {
+  padding: 20px;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(23 37 84 / 9%);
+  text-align: center;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgb(23 37 84 / 15%);
+}
+
+.game-card.is-favorite {
+  border-color: #eab308;
+  background: #fefce8;
+}
+
+.game-card__emoji {
+  font-size: 48px;
+  line-height: 1.2;
+}
+
+.game-card__name {
+  margin: 12px 0 8px;
+  overflow-wrap: anywhere;
+}
+
+.game-card__genre,
+.game-card__players {
+  margin: 6px 0;
+  color: #64748b;
+}
+
+.game-card__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.like-btn,
+.fav-btn {
+  padding: 9px 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #172554;
+  font: inherit;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.like-btn:hover,
+.fav-btn:hover {
+  background: #eff6ff;
+}
+
+.game-card.is-favorite .fav-btn {
+  border-color: #eab308;
+  background: #fef08a;
+}
+
+@media (max-width: 480px) {
+  .games-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+  }
+}
